@@ -25,6 +25,14 @@ This package is a **source backup**. It makes no changes to the live website.
 
 Note: `put` and remote `cd` work inside SFTP. `lcd` chooses the local download directory. Avoid using `~` in SFTP local paths; absolute WSL paths are more reliable.
 
+## Recovery scope and limitations
+
+Git holds the PHP source, configuration **examples** and documentation. It does **not** hold the production secrets or private runtime data.
+
+Reinstalling the PHP application and recreating valid configuration restores functionality, but **restoring historical unique-recipient statistics requires both the original `stats_secret` from the private statistics configuration and its corresponding `cv-stats.json`**. A new secret causes previously seen email addresses to hash differently. A new statistics file resets the counters.
+
+Keep any recovery copies of the actual private configuration and statistics data encrypted and access-controlled **outside Git**. The existing SMTP configuration must not be retrieved, inspected, modified or overwritten as part of routine maintenance. If a credential is lost, recover it through an approved secure channel or issue a replacement; do not look for it in repository history.
+
 ## Privacy and hardening work still outstanding
 
 - Confirm via a non-secret test resource that the private directory denies HTTP access. Never attempt to view secret contents over HTTP to test this.
