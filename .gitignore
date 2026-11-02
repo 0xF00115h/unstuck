@@ -1,0 +1,18 @@
+# Private configuration and hosting runtime material
+**/unstuck-mail-config.php
+**/cv-stats-config.php
+**/cv-stats.json
+**/cv-events.jsonl
+**/cv-pending-*.json
+**/cv-*.json
+**/.security-check-*/
+**/cv-audit/
+.env
+.env.*
+*.pem
+*.key
+# Operator copies and incident artifacts
+*.production-backup
+*.pre-audit
+*.previous
+*.local
