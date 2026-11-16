@@ -6,7 +6,7 @@
     "cv-request.html": "ae873b31f474d019221778f66e510f81fab16583fcfd7285916089c105a2d026",
     "cv-request/index.html": "6e0ca67fca930e4ef57556336402e2614c1c862f4483d24de31fc1482267b2af",
     "history/index.html": "4bedcaaae0049a0225b79e04e9ea8c728235894ef6bd316b8637c498f44fd3c3",
-    "index.html": "9fb7f9c132528094a8638f48a0dbb0130241969758636ef889e142ebcf9f45e4",
+    "index.html": "ae929388d5055cb0b0173f235cc1607514a5f82059f2036ad10b068a5f8e7f58",
     "offer/index.html": "e27c014eb9e980cc87c43165263251bb0019a7141cb78a8c1be85dfe2ea44bbe",
     "overview/index.html": "43a9a3ca3627871951bd610f9be946c2ae01fadd198563b566cc069caf23709c",
     "resources/bench_pics/01_multichannel_validation_setup.webp": "2181d4e820d1f2263845bed1272a2c23e980e24d75869a86207458343c28fbe4",
@@ -58,6 +58,6 @@
     "resources/profile/matthew-brice-profile.jpg": "1438605f6b5041382670e1e369f998cd4b05f2614c855270527ddea6885b0ba1",
     "theme.generated.css": "f246340e2bf567cab7a3758d27b119ea703e4a79de934d04aea4dbcbf6128058"
   },
-  "site_sha256": "548b31bd295f691b3eb0dbed57ca464fe4da17438e0ff5368c7731577e4699ca",
+  "site_sha256": "02693bd54b31d59645c6c7f4182491d1d9fcfc85506a8dd16bf34d17035ddce9",
   "version": 1
 }
