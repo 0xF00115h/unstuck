@@ -163,23 +163,23 @@ body>main{height:calc(100dvh - var(--cv-site-bar-height))}
 </header>
 <main><section class="request" aria-labelledby="cv-heading"><h1 id="cv-heading">Explore engineering capabilities</h1><p class="intro">Interested in a particular area of my work? Select a technical profile and I'll send more details. No obligation or project specification needed.</p>
 <form id="cv-request-form"><fieldset><legend>I'm interested in...</legend>
-<label class="choice"><input type="checkbox" name="areas" value="RF / microwave" checked>RF / microwave</label>
+<label class="choice"><input type="checkbox" name="areas" value="RF / microwave">RF / microwave</label>
 <label class="choice"><input type="checkbox" name="areas" value="Analogue / power electronics">Analogue / power electronics</label>
 <label class="choice"><input type="checkbox" name="areas" value="Embedded hardware / firmware">Embedded hardware / firmware</label>
 <label class="choice"><input type="checkbox" name="areas" value="Python / test automation">Python / test automation</label>
 <label class="choice"><input type="checkbox" name="areas" value="Measurement / validation">Measurement / validation</label>
-<label class="choice"><input type="checkbox" name="areas" value="Multidisciplinary / other">Multidisciplinary / other</label></fieldset>
+<label class="choice"><input type="checkbox" name="areas" value="Multidisciplinary / other" checked>Multidisciplinary / other</label></fieldset>
 <div class="cv-fit-panel" aria-live="polite">
  <strong>Suggested CV basis</strong>
- <p id="cv-fit-recommendation">RF engineering</p>
+ <p id="cv-fit-recommendation">General Engineering</p>
  <p class="cv-fit-hint">Suggested from the interests above. You can choose any one, combination, or all three CVs.</p>
  <button type="button" id="cv-fit-apply">Use suggestion</button>
 </div>
 <fieldset class="cv-basis-choices"><legend>Choose CV basis (one or more)</legend>
- <label class="choice"><input type="checkbox" name="cv_basis" value="rf" checked>RF engineering</label>
- <label class="choice"><input type="checkbox" name="cv_basis" value="embedded">Embedded electronics / firmware</label>
- <label class="choice"><input type="checkbox" name="cv_basis" value="python">Python / test automation</label>
- <p class="cv-fit-hint" id="cv-basis-status" role="status">Selected: RF engineering</p>
+ <label class="choice"><input type="checkbox" name="cv_basis" value="general" checked>General Engineering</label>
+ <label class="choice"><input type="checkbox" name="cv_basis" value="rf">RF Development &amp; Validation</label>
+ <label class="choice"><input type="checkbox" name="cv_basis" value="embedded">Embedded Electronics &amp; PCB Development</label>
+ <p class="cv-fit-hint" id="cv-basis-status" role="status">Selected: General Engineering</p>
 </fieldset>
 <fieldset><legend>Reason for interest (optional)</legend>
 <label class="choice"><input type="radio" name="reason" value="Just exploring possibilities">Just exploring possibilities</label>
@@ -221,12 +221,12 @@ body>main{height:calc(100dvh - var(--cv-site-bar-height))}
 </div>
 </details><label class="cv-hp" aria-hidden="true" style="position:absolute;left:-10000px"><span>Website</span><input name="website" tabindex="-1" autocomplete="off"></label><button type="submit" class="submit">Request a focused CV</button><p class="status" role="status">Select your CV profiles and request a confirmation email.</p></form></section>
 <aside class="preview" aria-label="Illustrative CV previews"><button id="cv-debug-reveal" type="button" class="cv-obscure-toggle" hidden aria-expanded="false" aria-controls="cv-debug-tools">Show debug controls</button><div id="cv-debug-tools" class="cv-debug-tools" hidden><label class="cv-diff-toggle"><input id="cv-show-diffs" type="checkbox"> Show CV focus (yellow outlines)</label><label class="cv-diff-toggle"><input type="checkbox" id="cv-interest-colours"> Six-colour interest outlines (experimental)</label><button class="cv-obscure-toggle" id="cv-obscure" type="button" aria-pressed="false">Obscure main body</button><button type="button" id="cv-export-config" class="cv-obscure-toggle">Export config</button><textarea id="cv-config-output" readonly rows="3" aria-label="Exported viewer configuration" placeholder="Exported JSON appears here"></textarea><button type="button" id="cv-save-default" class="cv-obscure-toggle">Save as local default</button><small id="cv-config-status"></small></div><div class="documents" id="cv-gallery-stack" aria-label="Select a CV to view its two pages"><div class="cv-paper-rigid-group" id="cv-paper-rigid-group">
-<button class="cv-stack-marker cv-stack-marker--1" type="button" data-cv-label="embedded" aria-pressed="false"><span class="cv-stack-marker-no">1</span><span class="cv-stack-marker-name">Embedded</span></button>
-<button class="cv-stack-marker cv-stack-marker--2" type="button" data-cv-label="rf" aria-pressed="true"><span class="cv-stack-marker-no">2</span><span class="cv-stack-marker-name">RF Dev</span></button>
-<button class="cv-stack-marker cv-stack-marker--3" type="button" data-cv-label="python" aria-pressed="false"><span class="cv-stack-marker-no">3</span><span class="cv-stack-marker-name">Python Test</span></button>
-<img class="document is-selected" data-cv="rf" tabindex="0" role="button" aria-label="Select RF engineering CV" alt="First page of RF engineering CV" src="resources/cv_previews/rf-p1.webp">
-<img class="document" data-cv="embedded" tabindex="0" role="button" aria-label="Select embedded engineering CV" alt="First page of embedded engineering CV" src="resources/cv_previews/embedded-p1.webp">
-<img class="document" data-cv="python" tabindex="0" role="button" aria-label="Select Python automation CV" alt="First page of Python test automation CV" src="resources/cv_previews/python-p1.webp"></div></div>
+<button class="cv-stack-marker cv-stack-marker--1" type="button" data-cv-label="general" aria-pressed="true"><span class="cv-stack-marker-no">1</span><span class="cv-stack-marker-name">General</span></button>
+<button class="cv-stack-marker cv-stack-marker--2" type="button" data-cv-label="rf" aria-pressed="false"><span class="cv-stack-marker-no">2</span><span class="cv-stack-marker-name">RF Dev</span></button>
+<button class="cv-stack-marker cv-stack-marker--3" type="button" data-cv-label="embedded" aria-pressed="false"><span class="cv-stack-marker-no">3</span><span class="cv-stack-marker-name">Embedded / PCB</span></button>
+<img class="document" data-cv="rf" tabindex="0" role="button" aria-label="Select RF development and validation CV" alt="First page of RF development and validation CV" src="resources/cv_previews/rf-p1.webp">
+<img class="document is-selected" data-cv="general" tabindex="0" role="button" aria-label="Select General Engineering CV" alt="First page of General Engineering CV" src="resources/cv_previews/general-p1.webp">
+<img class="document" data-cv="embedded" tabindex="0" role="button" aria-label="Select embedded electronics and PCB development CV" alt="First page of embedded electronics and PCB development CV" src="resources/cv_previews/embedded-p1.webp"></div></div>
 <div class="cv-gallery-full" id="cv-gallery-full" aria-live="polite"><img id="cv-gallery-page" alt="Selected CV page"></div>
 
 </aside></main>
@@ -235,8 +235,14 @@ body>main{height:calc(100dvh - var(--cv-site-bar-height))}
  const form=document.getElementById('cv-request-form');
  const button=form.querySelector('button[type="submit"]');
  const status=form.querySelector('.status');
+ const pagesPreview=location.hostname.endsWith('.github.io');
+ if(pagesPreview){
+  button.disabled=true;
+  status.textContent='GitHub Pages preview only. Email delivery is not available here.';
+ }
  form.addEventListener('submit',async function(event){
   event.preventDefault();
+  if(pagesPreview)return;
   if(!form.reportValidity())return;
   const areas=Array.from(form.querySelectorAll('input[name="areas"]:checked'));
   const basis=Array.from(form.querySelectorAll('input[name="cv_basis"]:checked'));
@@ -258,7 +264,7 @@ body>main{height:calc(100dvh - var(--cv-site-bar-height))}
 })();
 </script><script src="resources/cv_previews/interest-map.js"></script><script id="cv-gallery-controls">
 (function(){
- const previews=[{id:'rf',label:'RF engineering'},{id:'embedded',label:'Embedded electronics'},{id:'python',label:'Python test automation'}];
+ const previews=[{id:'rf',label:'RF Development & Validation'},{id:'general',label:'General Engineering'},{id:'embedded',label:'Embedded Electronics & PCB Development'}];
  const pane=document.querySelector('.preview'), cards=Array.from(document.querySelectorAll('.document'));
  const page=document.getElementById('cv-gallery-page');
  const full=document.getElementById('cv-gallery-full');
@@ -604,7 +610,7 @@ body>main{height:calc(100dvh - var(--cv-site-bar-height))}
  });
 
  // Built-in defaults used for both local previews and hosted pages.
- const builtInDefault={version:1,selected:'embedded',stackPages:[1,1,1],
+ const builtInDefault={version:1,selected:'general',stackPages:[1,1,1],
    radial:-10.47198,x:159,y:-166,stackZoom:2.2,
    focusOutline:true,obscure:true,expandedPage:0,fullZoom:1};
  selected=previews.findIndex(item=>item.id===builtInDefault.selected);
@@ -704,21 +710,21 @@ body>main{height:calc(100dvh - var(--cv-site-bar-height))}
  const output=document.getElementById('cv-fit-recommendation');
  const status=document.getElementById('cv-basis-status');
  const apply=document.getElementById('cv-fit-apply');
- const names={rf:'RF engineering',embedded:'Embedded electronics / firmware',python:'Python / test automation'};
+ const names={general:'General Engineering',rf:'RF Development & Validation',embedded:'Embedded Electronics & PCB Development'};
  const weights={
-  'RF / microwave':{rf:5,embedded:1,python:1},
-  'Analogue / power electronics':{rf:2,embedded:4,python:1},
-  'Embedded hardware / firmware':{rf:1,embedded:5,python:1},
-  'Python / test automation':{rf:1,embedded:1,python:5},
-  'Measurement / validation':{rf:3,embedded:2,python:4},
-  'Multidisciplinary / other':{rf:2,embedded:2,python:2}
+  'RF / microwave':{rf:5,embedded:1,general:2},
+  'Analogue / power electronics':{rf:2,embedded:5,general:3},
+  'Embedded hardware / firmware':{rf:1,embedded:5,general:2},
+  'Python / test automation':{rf:1,embedded:1,general:5},
+  'Measurement / validation':{rf:4,embedded:2,general:4},
+  'Multidisciplinary / other':{rf:1,embedded:1,general:5}
  };
- let suggested=['rf'];
+ let suggested=['general'];
  function getSuggestion(){
   const chosen=interests.filter(el=>el.checked).map(el=>el.value);
   if(!chosen.length)return [];
-  if(chosen.length===6)return ['rf','embedded','python'];
-  const score={rf:0,embedded:0,python:0};
+  if(chosen.length===6)return ['general','rf','embedded'];
+  const score={general:0,rf:0,embedded:0};
   chosen.forEach(k=>Object.keys(score).forEach(id=>score[id]+=(weights[k]?.[id]||0)));
   const ordered=Object.keys(score).sort((a,b)=>score[b]-score[a]);
   const best=score[ordered[0]];
